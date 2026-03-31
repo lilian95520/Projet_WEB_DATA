@@ -1,0 +1,32 @@
+question,baseline_answer,rag_mode,rag_repaired,rag_num_rows,rag_preview,rag_query,rag_error
+Which persons are in the graph?,"I couldn't find any specific information on a ""Manhattan Project"" or an ""atomic bomb history"" that includes a graph. However, I can provide some general information about the Manhattan Project and its key participants.
+
+The Manhattan Project was a research and development project during World War II",rule_based,False,20,"[('http://example.org/bombe_atomic/122nd_Anti-Aircraft',), ('http://example.org/bombe_atomic/A_C_Bhaktivedanta_Swami_Prabhupada',), ('http://example.org/bombe_atomic/A_Q_Khan',)]","PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX schema1: <http://example.org/bombe_atomic/schema/>
+SELECT ?person WHERE { ?person rdf:type schema1:Person . } LIMIT 20",
+Which organizations are in the graph?,"The Manhattan Project was a research and development project that produced the world's first nuclear weapons during World War II. The main organizations involved in the Manhattan Project were:
+
+1. **U.S. Army Chemical Corps**: responsible for developing and testing the hydrogen bomb.
+2. **Office of ",rule_based,False,20,"[('http://example.org/bombe_atomic/121st',), ('http://example.org/bombe_atomic/20th_Air_Force',), ('http://example.org/bombe_atomic/320th_Troop_Carrier_Squadron',)]","PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX schema1: <http://example.org/bombe_atomic/schema/>
+SELECT ?organization WHERE { ?organization rdf:type schema1:Organization . } LIMIT 20",
+Which places are in the graph?,"I'm not aware of any specific graph related to the Manhattan Project or atomic bomb history. However, I can provide you with information on key locations associated with the development and testing of the atomic bomb.
+
+The Manhattan Project was a research and development project that produced the fi",rule_based,False,20,"[('http://example.org/bombe_atomic/%C3%89douard_Vuillard',), ('http://example.org/bombe_atomic/-_York',), ('http://example.org/bombe_atomic/357H',)]","PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX schema1: <http://example.org/bombe_atomic/schema/>
+SELECT ?place WHERE { ?place rdf:type schema1:Place . } LIMIT 20",
+Who met with whom?,"The Manhattan Project, a secret research and development project during World War II that produced the first nuclear weapons, involved numerous individuals from various organizations. Here's an overview of who met with whom:
+
+**Key Players:**
+
+1. **J. Robert Oppenheimer**: As the director of the Los",rule_based,False,3,"[('http://example.org/bombe_atomic/Briggs', 'http://example.org/bombe_atomic/October_1939_5'), ('http://example.org/bombe_atomic/Briggs', 'http://example.org/bombe_atomic/Szilard'), ('http://example.org/bombe_atomic/Groves', 'http://example.org/bombe_atomic/J_Robert_Oppenheimer')]","PREFIX schema1: <http://example.org/bombe_atomic/schema/>
+SELECT ?p1 ?p2 WHERE { ?p1 schema1:meet_with ?p2 . } LIMIT 20",
+Who met Openheimer?,"The meeting between J. Robert Oppenheimer and Enrico Fermi occurred on August 29, 1942, in Cambridge, Massachusetts. However, it was not directly with Edward Teller who would later play a significant role in the development of the hydrogen bomb.
+
+Instead, the meeting took place at the Office of Scie",llm,False,20,"[('http://example.org/bombe_atomic/%C3%89douard_Vuillard', 'Édouard Vuillard'), ('http://example.org/bombe_atomic/-_York', '- York'), ('http://example.org/bombe_atomic/0022-0094', '0022-0094')]","PREFIX schema1: <http://example.org/bombe_atomic/schema/>
+SELECT ?entity ?label
+WHERE {
+  ?entity schema1:foundAt ""https://en.wikipedia.org/wiki/J._Robert_Oppenheimer""^^xsd:anyURI .
+  ?entity rdfs:label ?label .
+}
+LIMIT 20",

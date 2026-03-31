@@ -1,0 +1,464 @@
+@prefix ex: <http://example.org/bombe_atomic/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:AAA rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q280732> .
+
+ex:Alex rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q13258171> .
+
+ex:Allied rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q23681360> .
+
+ex:Anderson rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1848748> .
+
+ex:Armageddon rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q208344> .
+
+ex:Army rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q37726> .
+
+ex:Arthur_Compton rdfs:comment "Wikidata alignment confidence: 0.8535"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q127944> .
+
+ex:Atomic_Bomb rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16242753> .
+
+ex:Atomic_Heritage_Foundation rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4817286> .
+
+ex:Bainbridge rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q27037178> .
+
+ex:Berkeley rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q484678> .
+
+ex:Bethe rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q37203820> .
+
+ex:Bockscar rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q697041> .
+
+ex:Boeing rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q66> .
+
+ex:Britain rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q37554962> .
+
+ex:Bulletin rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q88163834> .
+
+ex:Bush rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1484464> .
+
+ex:California rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q99> .
+
+ex:Cambridge rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q49111> .
+
+ex:Cambridge_University_Press rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q912887> .
+
+ex:Canada rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16> .
+
+ex:Carey rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5039154> .
+
+ex:Catherine_L rdfs:comment "Wikidata alignment confidence: 0.8576"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q29570764> .
+
+ex:Charles rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2958359> .
+
+ex:Chicago rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1297> .
+
+ex:China rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q29520> .
+
+ex:Christy rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5113618> .
+
+ex:Chuck rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q989983> .
+
+ex:Churchill rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16865587> .
+
+ex:Columbia_University rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q49088> .
+
+ex:Conant rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q21506640> .
+
+ex:Congress rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2495862> .
+
+ex:Connecticut rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q779> .
+
+ex:Critical_Assembly rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5186597> .
+
+ex:Cuba rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q241> .
+
+ex:DOE rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q37110043> .
+
+ex:David rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18057751> .
+
+ex:Dimples rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q27960258> .
+
+ex:Dolan rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16869610> .
+
+ex:DuPont rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18627472> .
+
+ex:Edward_Teller rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6733> .
+
+ex:Enola_Gay rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q204424> .
+
+ex:Ernest_Lawrence rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q169577> .
+
+ex:FBI rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q42301907> .
+
+ex:Fat_Man rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q188163> .
+
+ex:Fermi rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q76912274> .
+
+ex:France rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q142> .
+
+ex:Frank rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q220546> .
+
+ex:GAC rdfs:comment "Wikidata alignment confidence: 0.78"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q44606> .
+
+ex:Germany rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q183> .
+
+ex:Groves rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4150025> .
+
+ex:Guardian rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5614024> .
+
+ex:Hanford rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18145398> .
+
+ex:Hans_Bethe rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q155794> .
+
+ex:Harry_S_Truman rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11613> .
+
+ex:Harry_S_Truman_Presidential rdfs:comment "Wikidata alignment confidence: 0.8187"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q107494543> .
+
+ex:Harvard rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q575682> .
+
+ex:Henriksen rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q21492192> .
+
+ex:Hirohito rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q34479> .
+
+ex:Hiroshima rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q34664> .
+
+ex:J_Robert rdfs:comment "Wikidata alignment confidence: 0.78"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q105424013> .
+
+ex:J_Robert_Oppenheimer rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q47512809> .
+
+ex:James rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q677191> .
+
+ex:Japan rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17> .
+
+ex:John rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4925477> .
+
+ex:Jumbo rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2262314> .
+
+ex:Kennedy rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q120401> .
+
+ex:Kokura rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q516373> .
+
+ex:Kyoto rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q34600> .
+
+ex:LANL rdfs:comment "Wikidata alignment confidence: 0.7573"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q604437> .
+
+ex:Lawrence rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15635788> .
+
+ex:Leslie rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q26736517> .
+
+ex:Leslie_Groves rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q314675> .
+
+ex:Leslie_R_Groves rdfs:comment "Wikidata alignment confidence: 0.9266"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q314675> .
+
+ex:Lillian rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16420442> .
+
+ex:Little_Boy rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q181013> .
+
+ex:Livermore rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16872368> .
+
+ex:London rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q84> .
+
+ex:Los_Alamos rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q318637> .
+
+ex:Los_Alamos_Laboratory rdfs:comment "Wikidata alignment confidence: 0.8535"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q379848> .
+
+ex:Los_Alamos_National_Laboratory rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q379848> .
+
+ex:Luis_Alvarez rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q124908132> .
+
+ex:Manhattan rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11299> .
+
+ex:Manhattan_Project rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q127050> .
+
+ex:Mark rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q13610143> .
+
+ex:Marshall rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q52996> .
+
+ex:Massachusetts rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q771> .
+
+ex:MeV rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q121669336> .
+
+ex:Meade rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16876728> .
+
+ex:Michael rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4927524> .
+
+ex:Mike rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q361309> .
+
+ex:Nagasaki rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q38234> .
+
+ex:National_Park_Service rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q308439> .
+
+ex:Navy rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4508> .
+
+ex:New_Jersey rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1408> .
+
+ex:New_Mexico rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1522> .
+
+ex:New_York rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1384> .
+
+ex:New_York_City rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q60> .
+
+ex:Nichols rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q110931028> .
+
+ex:North_Carolina rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1454> .
+
+ex:Oak_Ridge rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q48809> .
+
+ex:Oppenheimer rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q21431219> .
+
+ex:Oxford_University_Press rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q217595> .
+
+ex:PDF rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q42332> .
+
+ex:Pennsylvania_State_University_Press rdfs:comment "Wikidata alignment confidence: 0.901"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7163300> .
+
+ex:Pentagon rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18435290> .
+
+ex:Peter rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2793400> .
+
+ex:Physical_Review rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q869847> .
+
+ex:Princeton_University_Press rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1708210> .
+
+ex:Project_Alberta rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7248998> .
+
+ex:Radiation_Effects_Research_Foundation rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7280334> .
+
+ex:Restricted_Data rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7316288> .
+
+ex:Richard rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1249148> .
+
+ex:Richard_G rdfs:comment "Wikidata alignment confidence: 0.83"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q110417615> .
+
+ex:Robert rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4927937> .
+
+ex:Robert_Oppenheimer rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q132537> .
+
+ex:Robert_Serber rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1385071> .
+
+ex:Roger_A rdfs:comment "Wikidata alignment confidence: 0.7919"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q105424021> .
+
+ex:Roosevelt rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7366409> .
+
+ex:Samuel rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q629347> .
+
+ex:Schuster rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1391305> .
+
+ex:Serber rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q37469453> .
+
+ex:Simon rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4117588> .
+
+ex:Simon_Schuster rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1756332> .
+
+ex:Smyth rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q27106112> .
+
+ex:Somervell rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7559956> .
+
+ex:Stalin rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18063553> .
+
+ex:Stimson rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q21507967> .
+
+ex:Sublette rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q601626> .
+
+ex:Sweeney rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q27229604> .
+
+ex:TNT rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q170167> .
+
+ex:Teller rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16884381> .
+
+ex:Tennessee rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1509> .
+
+ex:The_Manhattan_Project rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q77245567> .
+
+ex:The_New_York_Times rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9684> .
+
+ex:The_United_States rdfs:comment "Wikidata alignment confidence: 0.8967"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30> .
+
+ex:Thin_Man rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16239943> .
+
+ex:Thomas rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16428906> .
+
+ex:Tokyo rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7473516> .
+
+ex:Trinity rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7842531> .
+
+ex:Truman rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q55560131> .
+
+ex:United_States rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30> .
+
+ex:United_States_Army_Center_of_Military_History rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7889463> .
+
+ex:University_of_California rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q184478> .
+
+ex:Washington rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1223> .
+
+ex:Wellerstein rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30511803> .
+
+ex:William_J rdfs:comment "Wikidata alignment confidence: 0.7992"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q105319647> .
+
+ex:plutonium-239 rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1141329> .
+
+ex:the_Manhattan_Project rdfs:comment "Wikidata alignment confidence: 1.0"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q77245567> .
+
+ex:the_Soviet_Union rdfs:comment "Wikidata alignment confidence: 0.8871"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15180> .
+
+ex:the_United_Kingdom rdfs:comment "Wikidata alignment confidence: 0.905"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q145> .
+
+ex:the_United_States rdfs:comment "Wikidata alignment confidence: 0.8967"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30> .
+
+ex:the_University_of_California rdfs:comment "Wikidata alignment confidence: 0.7573"^^xsd:string ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5870629> .
+

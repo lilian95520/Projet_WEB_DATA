@@ -1,0 +1,96 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://example.org/bombe_atomic/schema/> .
+
+schema1:approve_on a owl:ObjectProperty ;
+    rdfs:label "approve_on" ;
+    rdfs:domain schema1:Person ;
+    rdfs:range schema1:Date .
+
+schema1:ask_in a owl:ObjectProperty ;
+    rdfs:label "ask_in" ;
+    rdfs:domain schema1:Thing ;
+    rdfs:range schema1:Thing .
+
+schema1:award_in a owl:ObjectProperty ;
+    rdfs:label "award_in" ;
+    rdfs:domain schema1:Thing ;
+    rdfs:range schema1:Thing .
+
+schema1:choose a owl:ObjectProperty ;
+    rdfs:label "choose" ;
+    rdfs:domain schema1:Person ;
+    rdfs:range schema1:Organization .
+
+schema1:create_in a owl:ObjectProperty ;
+    rdfs:label "create_in" ;
+    rdfs:domain schema1:Person ;
+    rdfs:range schema1:Place .
+
+schema1:draft_in a owl:ObjectProperty ;
+    rdfs:label "draft_in" ;
+    rdfs:domain schema1:Thing ;
+    rdfs:range schema1:Thing .
+
+schema1:form_on a owl:ObjectProperty ;
+    rdfs:label "form_on" ;
+    rdfs:domain schema1:Organization ;
+    rdfs:range schema1:Date .
+
+schema1:foundAt a owl:DatatypeProperty ;
+    rdfs:label "foundAt" ;
+    rdfs:domain schema1:Thing .
+
+schema1:meet_with a owl:ObjectProperty ;
+    rdfs:label "meet_with" ;
+    rdfs:domain schema1:Person ;
+    rdfs:range schema1:Person .
+
+schema1:negotiate_in a owl:ObjectProperty ;
+    rdfs:label "negotiate_in" ;
+    rdfs:domain schema1:Thing ;
+    rdfs:range schema1:Thing .
+
+schema1:organize_at a owl:ObjectProperty ;
+    rdfs:label "organize_at" ;
+    rdfs:domain schema1:Person ;
+    rdfs:range schema1:Organization .
+
+schema1:recommend a owl:ObjectProperty ;
+    rdfs:label "recommend" ;
+    rdfs:domain schema1:Thing ;
+    rdfs:range schema1:Thing .
+
+schema1:research_at a owl:ObjectProperty ;
+    rdfs:label "research_at" ;
+    rdfs:domain schema1:Person ;
+    rdfs:range schema1:Organization .
+
+schema1:sign_on a owl:ObjectProperty ;
+    rdfs:label "sign_on" ;
+    rdfs:domain schema1:Person ;
+    rdfs:range schema1:Date .
+
+schema1:supportedBySentence a owl:DatatypeProperty ;
+    rdfs:label "supportedBySentence" ;
+    rdfs:domain schema1:Thing .
+
+schema1:Place a owl:Class ;
+    rdfs:label "Place" ;
+    rdfs:subClassOf schema1:Thing .
+
+schema1:Date a owl:Class ;
+    rdfs:label "Date" ;
+    rdfs:subClassOf schema1:Thing .
+
+schema1:Organization a owl:Class ;
+    rdfs:label "Organization" ;
+    rdfs:subClassOf schema1:Thing .
+
+schema1:Person a owl:Class ;
+    rdfs:label "Person" ;
+    rdfs:subClassOf schema1:Thing .
+
+schema1:Thing a owl:Class ;
+    rdfs:label "Thing" .
+

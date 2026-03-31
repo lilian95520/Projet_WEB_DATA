@@ -1,0 +1,201 @@
+local_entity,local_type,matched,wikidata_id,wikidata_uri,wikidata_label,wikidata_description,confidence,rank,error,keep
+pp,GPE,True,Q2112227,http://www.wikidata.org/entity/Q2112227,Progress Party,ruling party in Ghana (1969-1972),0.28,1.0,,False
+Oppenheimer,ORG,True,Q21431219,http://www.wikidata.org/entity/Q21431219,Oppenheimer,family name,1.0,1.0,,True
+Hiroshima,GPE,True,Q34664,http://www.wikidata.org/entity/Q34664,Hiroshima,"capital city of Hiroshima Prefecture, Japan",1.0,1.0,,True
+Nagasaki,GPE,True,Q38234,http://www.wikidata.org/entity/Q38234,Nagasaki,"core city in Kyushu, Japan",1.0,1.0,,True
+PDF,ORG,True,Q42332,http://www.wikidata.org/entity/Q42332,PDF,family of file formats used to present documents,1.0,1.0,,True
+Japan,GPE,True,Q17,http://www.wikidata.org/entity/Q17,Japan,island country in East Asia,1.0,1.0,,True
+New York,GPE,True,Q1384,http://www.wikidata.org/entity/Q1384,New York,state of the United States of America,1.0,1.0,,True
+Los Alamos,GPE,True,Q318637,http://www.wikidata.org/entity/Q318637,Los Alamos,"census-designated place in and county seat of Los Alamos County, New Mexico, United States",1.0,2.0,,True
+U.S.,GPE,True,Q848629,http://www.wikidata.org/entity/Q848629,U.S. News & World Report,American news magazine,0.3157,5.0,,False
+the United States,GPE,True,Q30,http://www.wikidata.org/entity/Q30,United States,country located primarily in North America,0.8967,1.0,,True
+the Manhattan Project,ORG,True,Q77245567,http://www.wikidata.org/entity/Q77245567,The Manhattan Project,double episode of the 2012–2017 Teenage Mutant Ninja Turtles animated television series,1.0,2.0,,True
+Hoddeson,PERSON,True,Q1825220,http://www.wikidata.org/entity/Q1825220,Lillian Hoddeson,American historian of science,0.6967,1.0,,False
+New Mexico,GPE,True,Q1522,http://www.wikidata.org/entity/Q1522,New Mexico,state of the United States of America,1.0,1.0,,True
+Trinity,ORG,True,Q7842531,http://www.wikidata.org/entity/Q7842531,Trinity,"town in Newfoundland and Labrador, Canada",1.0,2.0,,True
+Washington,GPE,True,Q1223,http://www.wikidata.org/entity/Q1223,Washington,state of the United States of America,1.0,1.0,,True
+Bird & Sherwin,ORG,False,,,,,0.0,,,False
+Hewlett & Anderson 1962,ORG,False,,,,,0.0,,,False
+ISSN,ORG,True,Q70460099,http://www.wikidata.org/entity/Q70460099,ISSN Portal,online bibliographic database of the ISSN International Centre,0.5633,2.0,,False
+J. Robert Oppenheimer,PERSON,True,Q47512809,http://www.wikidata.org/entity/Q47512809,J. Robert Oppenheimer,painting by Ernest Hamlin Baker,1.0,2.0,,True
+TNT,ORG,True,Q170167,http://www.wikidata.org/entity/Q170167,TNT,impact-resistant high explosive,1.0,1.0,,True
+the Soviet Union,GPE,True,Q15180,http://www.wikidata.org/entity/Q15180,Soviet Union,former country in Eurasia (1922–1991),0.8871,1.0,,True
+Army,ORG,True,Q37726,http://www.wikidata.org/entity/Q37726,army,military branch for ground warfare,1.0,3.0,,True
+Manhattan,GPE,True,Q11299,http://www.wikidata.org/entity/Q11299,Manhattan,"borough of New York City, New York, United States",1.0,1.0,,True
+Oak Ridge,GPE,True,Q48809,http://www.wikidata.org/entity/Q48809,Oak Ridge,"city in Tennessee, United States",1.0,2.0,,True
+Cassidy 2005,PERSON,False,,,,,0.0,,,False
+Los Alamos National Laboratory,ORG,True,Q379848,http://www.wikidata.org/entity/Q379848,Los Alamos National Laboratory,research laboratory initially involved in the design of nuclear weapons,1.0,1.0,,True
+Oppenheimer,PERSON,True,Q21431219,http://www.wikidata.org/entity/Q21431219,Oppenheimer,family name,1.0,1.0,,True
+Truman,PERSON,True,Q55560131,http://www.wikidata.org/entity/Q55560131,Truman,male given name,1.0,1.0,,True
+Fat Man,ORG,True,Q188163,http://www.wikidata.org/entity/Q188163,Fat Man,American nuclear bomb,1.0,1.0,,True
+Little Boy,PERSON,True,Q181013,http://www.wikidata.org/entity/Q181013,Little Boy,US nuclear bomb,1.0,1.0,,True
+The New York Times,ORG,True,Q9684,http://www.wikidata.org/entity/Q9684,The New York Times,American daily newspaper (founded 1851),1.0,1.0,,True
+D.C.,GPE,True,Q61,http://www.wikidata.org/entity/Q61,"Washington, D.C.",capital city of the United States of America,0.43,1.0,,False
+Coster-Mullen,ORG,False,,,,,0.0,,,False
+Marshall,PERSON,True,Q52996,http://www.wikidata.org/entity/Q52996,Marshall,"small city and county seat of Harrison County, Texas, United States",1.0,1.0,,True
+California,GPE,True,Q99,http://www.wikidata.org/entity/Q99,California,state of the United States of America,1.0,1.0,,True
+Groves,ORG,True,Q4150025,http://www.wikidata.org/entity/Q4150025,Groves,family name,1.0,1.0,,True
+Berkeley,GPE,True,Q484678,http://www.wikidata.org/entity/Q484678,Berkeley,"city in Alameda County, California, United States",1.0,1.0,,True
+Tokyo,GPE,True,Q7473516,http://www.wikidata.org/entity/Q7473516,Tokyo,"special wards in the eastern part of Tokyo Metropolis in Japan, that used to form a single city",1.0,1.0,,True
+Alex,PERSON,True,Q13258171,http://www.wikidata.org/entity/Q13258171,Alex,unisex given name,1.0,1.0,,True
+US,GPE,True,Q30,http://www.wikidata.org/entity/Q30,United States,country located primarily in North America,0.2967,1.0,,False
+Allied,ORG,True,Q23681360,http://www.wikidata.org/entity/Q23681360,Allied,2016 film by Robert Zemeckis,1.0,1.0,,True
+London,GPE,True,Q84,http://www.wikidata.org/entity/Q84,London,capital and largest city of England and the United Kingdom,1.0,1.0,,True
+Norris 2002,ORG,False,,,,,0.0,,,False
+Chicago,GPE,True,Q1297,http://www.wikidata.org/entity/Q1297,Chicago,"city and county seat of Cook County, and largest city in State of Illinois, United States of America",1.0,1.0,,True
+Germany,GPE,True,Q183,http://www.wikidata.org/entity/Q183,Germany,country in Central Europe,1.0,1.0,,True
+United States,GPE,True,Q30,http://www.wikidata.org/entity/Q30,United States,country located primarily in North America,1.0,1.0,,True
+Richard,PERSON,True,Q1249148,http://www.wikidata.org/entity/Q1249148,Richard,male given name,1.0,1.0,,True
+LANL,ORG,True,Q604437,http://www.wikidata.org/entity/Q604437,Lanloup,"commune in Côtes-d'Armor, France",0.7573,4.0,,True
+Wellerstein,PERSON,True,Q30511803,http://www.wikidata.org/entity/Q30511803,Wellerstein,hill in Germany,1.0,1.0,,True
+Nichols,PERSON,True,Q110931028,http://www.wikidata.org/entity/Q110931028,Nichols,unisex given name,1.0,1.0,,True
+Canada,GPE,True,Q16,http://www.wikidata.org/entity/Q16,Canada,country in North America,1.0,1.0,,True
+Edward Teller,PERSON,True,Q6733,http://www.wikidata.org/entity/Q6733,Edward Teller,Hungarian-American Jewish nuclear physicist (1908–2003),1.0,1.0,,True
+Robert Oppenheimer,PERSON,True,Q132537,http://www.wikidata.org/entity/Q132537,Robert Oppenheimer,"American theoretical physicist, known as ""father of the atomic bomb"" (1904–1967)",1.0,1.0,,True
+USSR,GPE,True,Q758861,http://www.wikidata.org/entity/Q758861,USSR State Prize,Soviet Union's state honor,0.43,2.0,,False
+Fermi,GPE,True,Q76912274,http://www.wikidata.org/entity/Q76912274,Fermi,family name,1.0,1.0,,True
+Bockscar,GPE,True,Q697041,http://www.wikidata.org/entity/Q697041,Bockscar,bomber that dropped Fat Man nuclear weapon on Nagasaki during World War II,1.0,1.0,,True
+John,PERSON,True,Q4925477,http://www.wikidata.org/entity/Q4925477,John,male given name,1.0,1.0,,True
+Young & Schilling,ORG,False,,,,,0.0,,,False
+Craven & Cate,ORG,False,,,,,0.0,,,False
+Kokura,PERSON,True,Q516373,http://www.wikidata.org/entity/Q516373,Kokura,"dissolved municipality in Fukuoka prefecture, Japan",1.0,1.0,,True
+Britain,GPE,True,Q37554962,http://www.wikidata.org/entity/Q37554962,Britain,family name,1.0,3.0,,True
+Kyoto,GPE,True,Q34600,http://www.wikidata.org/entity/Q34600,Kyoto,"city in the Kyōto Prefecture, Japan",1.0,2.0,,True
+Sweeney,ORG,True,Q27229604,http://www.wikidata.org/entity/Q27229604,Sweeney,family name,1.0,1.0,,True
+Roosevelt,PERSON,True,Q7366409,http://www.wikidata.org/entity/Q7366409,Roosevelt,family name,1.0,1.0,,True
+Robert,PERSON,True,Q4927937,http://www.wikidata.org/entity/Q4927937,Robert,male given name,1.0,1.0,,True
+China,GPE,True,Q29520,http://www.wikidata.org/entity/Q29520,China,"cultural region, ancient civilization, and nation in East Asia; mostly refers to the People's Republic of China in political situation and rarely refers to the Republic of China",1.0,3.0,,True
+Bainbridge,ORG,True,Q27037178,http://www.wikidata.org/entity/Q27037178,Bainbridge,family name,1.0,1.0,,True
+Tennessee,GPE,True,Q1509,http://www.wikidata.org/entity/Q1509,Tennessee,state of the United States of America,1.0,1.0,,True
+Simon & Schuster,ORG,True,Q1756332,http://www.wikidata.org/entity/Q1756332,Simon & Schuster,American publishing company,1.0,1.0,,True
+Stimson,PERSON,True,Q21507967,http://www.wikidata.org/entity/Q21507967,Stimson,family name,1.0,1.0,,True
+Fine & Remington,ORG,False,,,,,0.0,,,False
+Cambridge University Press,ORG,True,Q912887,http://www.wikidata.org/entity/Q912887,Cambridge University Press,publishing business of the University of Cambridge,1.0,1.0,,True
+Hanford,ORG,True,Q18145398,http://www.wikidata.org/entity/Q18145398,Hanford,family name,1.0,1.0,,True
+Berkeley,ORG,True,Q484678,http://www.wikidata.org/entity/Q484678,Berkeley,"city in Alameda County, California, United States",1.0,1.0,,True
+Teller,PERSON,True,Q16884381,http://www.wikidata.org/entity/Q16884381,Teller,family name,1.0,1.0,,True
+Nagasaki,ORG,True,Q38234,http://www.wikidata.org/entity/Q38234,Nagasaki,"core city in Kyushu, Japan",1.0,1.0,,True
+the Wayback Machine,ORG,True,Q110087414,http://www.wikidata.org/entity/Q110087414,The Ben Shapiro Show - The Wayback Machine | Ep. 734,episode of the Ben Shapiro Show,0.5652,1.0,,False
+Ernest Lawrence,PERSON,True,Q169577,http://www.wikidata.org/entity/Q169577,Ernest Lawrence,American nuclear physicist (1901–1958),1.0,1.0,,True
+Livermore,ORG,True,Q16872368,http://www.wikidata.org/entity/Q16872368,Livermore,family name,1.0,1.0,,True
+Restricted Data,ORG,True,Q7316288,http://www.wikidata.org/entity/Q7316288,Restricted Data,legal category of US nuclear secrets,1.0,1.0,,True
+Bulletin,PERSON,True,Q88163834,http://www.wikidata.org/entity/Q88163834,bulletin,"short report, especially one released through official channels to be broadcast or publicized",1.0,3.0,,True
+Bush,PERSON,True,Q1484464,http://www.wikidata.org/entity/Q1484464,Bush,family name,1.0,1.0,,True
+the University of California,ORG,True,Q5870629,http://www.wikidata.org/entity/Q5870629,"history of the University of California, Berkeley",aspect of history,0.7573,4.0,,True
+Lawrence,PERSON,True,Q15635788,http://www.wikidata.org/entity/Q15635788,Lawrence,male given name,1.0,1.0,,True
+Hansen 1995,PERSON,False,,,,,0.0,,,False
+the United Kingdom,GPE,True,Q145,http://www.wikidata.org/entity/Q145,United Kingdom,island country in north-west Europe,0.905,1.0,,True
+Campbell 2005,ORG,False,,,,,0.0,,,False
+Stalin,PERSON,True,Q18063553,http://www.wikidata.org/entity/Q18063553,Stalin,family name,1.0,4.0,,True
+Cambridge,GPE,True,Q49111,http://www.wikidata.org/entity/Q49111,Cambridge,"city in Middlesex County, Massachusetts, United States of America",1.0,1.0,,True
+Dimples,GPE,True,Q27960258,http://www.wikidata.org/entity/Q27960258,Dimples,painting by James A.S. Torrance,1.0,1.0,,True
+plutonium-239,GPE,True,Q1141329,http://www.wikidata.org/entity/Q1141329,plutonium-239,isotope of plutonium,1.0,1.0,,True
+Churchill,PERSON,True,Q16865587,http://www.wikidata.org/entity/Q16865587,Churchill,family name,1.0,1.0,,True
+DuPont,ORG,True,Q18627472,http://www.wikidata.org/entity/Q18627472,Dupont,family name,1.0,1.0,,True
+The Manhattan Project,ORG,True,Q77245567,http://www.wikidata.org/entity/Q77245567,The Manhattan Project,double episode of the 2012–2017 Teenage Mutant Ninja Turtles animated television series,1.0,2.0,,True
+New Jersey,GPE,True,Q1408,http://www.wikidata.org/entity/Q1408,New Jersey,state of the United States of America,1.0,1.0,,True
+Arthur Compton,PERSON,True,Q127944,http://www.wikidata.org/entity/Q127944,Arthur Holly Compton,American physicist (1892–1962),0.8535,1.0,,True
+David,PERSON,True,Q18057751,http://www.wikidata.org/entity/Q18057751,David,male given name,1.0,1.0,,True
+the Los Alamos Laboratory,ORG,False,,,,,0.0,,,False
+Los Alamos Laboratory,ORG,True,Q379848,http://www.wikidata.org/entity/Q379848,Los Alamos National Laboratory,research laboratory initially involved in the design of nuclear weapons,0.8535,1.0,,True
+Frank 1999,PERSON,False,,,,,0.0,,,False
+Atomic Heritage Foundation,ORG,True,Q4817286,http://www.wikidata.org/entity/Q4817286,Atomic Heritage Foundation,organization,1.0,1.0,,True
+France,GPE,True,Q142,http://www.wikidata.org/entity/Q142,France,"country in Western Europe and other continents (through its overseas territories in America, Africa and Oceania)",1.0,1.0,,True
+Thin Man,PERSON,True,Q16239943,http://www.wikidata.org/entity/Q16239943,Thin Man,Chinese punk band,1.0,1.0,,True
+Manhattan Project,ORG,True,Q127050,http://www.wikidata.org/entity/Q127050,Manhattan Project,World War II American R&D program that produced the first nuclear weapons,1.0,1.0,,True
+DOE,ORG,True,Q37110043,http://www.wikidata.org/entity/Q37110043,Doe,family name,1.0,1.0,,True
+Armageddon,GPE,True,Q208344,http://www.wikidata.org/entity/Q208344,Armageddon,1998 film directed by Michael Bay,1.0,1.0,,True
+Congress,ORG,True,Q2495862,http://www.wikidata.org/entity/Q2495862,congress,"formal meeting of representatives of different countries, states, organizations, etc.",1.0,3.0,,True
+Glasstone & Dolan,ORG,False,,,,,0.0,,,False
+Hirohito,PERSON,True,Q34479,http://www.wikidata.org/entity/Q34479,Hirohito,Emperor of Japan from 1926 to 1989,1.0,1.0,,True
+Richard G.,PERSON,True,Q110417615,http://www.wikidata.org/entity/Q110417615,Richard G. Kron,American astrophysicist,0.83,5.0,,True
+Leslie R. Groves,PERSON,True,Q314675,http://www.wikidata.org/entity/Q314675,Leslie Groves,United States Army Corps of Engineers officer (1896–1970),0.9266,1.0,,True
+the Manhattan Project's,ORG,False,,,,,0.0,,,False
+Oxford University Press,ORG,True,Q217595,http://www.wikidata.org/entity/Q217595,Oxford University Press,publishing arm of the University of Oxford,1.0,1.0,,True
+Conant,ORG,True,Q21506640,http://www.wikidata.org/entity/Q21506640,Conant,family name,1.0,1.0,,True
+Chuck,PERSON,True,Q989983,http://www.wikidata.org/entity/Q989983,Chuck,male given name,1.0,1.0,,True
+Truman,ORG,True,Q55560131,http://www.wikidata.org/entity/Q55560131,Truman,male given name,1.0,1.0,,True
+Thomas & Morgan-Witts,ORG,False,,,,,0.0,,,False
+Roger A.,PERSON,True,Q105424021,http://www.wikidata.org/entity/Q105424021,Roger A. Sala,"politician in Massachusetts, US",0.7919,2.0,,True
+the United States Atomic Energy Commission,ORG,False,,,,,0.0,,,False
+Cuba,GPE,True,Q241,http://www.wikidata.org/entity/Q241,Cuba,sovereign state situated on an island in the Caribbean Sea,1.0,1.0,,True
+Boeing,ORG,True,Q66,http://www.wikidata.org/entity/Q66,Boeing,American global aerospace and defense corporation,1.0,1.0,,True
+Frank,PERSON,True,Q220546,http://www.wikidata.org/entity/Q220546,Frank,male given name,1.0,1.0,,True
+Meade,GPE,True,Q16876728,http://www.wikidata.org/entity/Q16876728,Meade,family name,1.0,1.0,,True
+North Carolina,GPE,True,Q1454,http://www.wikidata.org/entity/Q1454,North Carolina,state of the United States of America,1.0,1.0,,True
+AEC,ORG,True,Q131754,http://www.wikidata.org/entity/Q131754,Aechmea,genus of plants,0.63,2.0,,False
+Teller,ORG,True,Q16884381,http://www.wikidata.org/entity/Q16884381,Teller,family name,1.0,1.0,,True
+Massachusetts,GPE,True,Q771,http://www.wikidata.org/entity/Q771,Massachusetts,state of the United States of America,1.0,1.0,,True
+Simon,PERSON,True,Q4117588,http://www.wikidata.org/entity/Q4117588,Simon,male given name,1.0,1.0,,True
+Critical Assembly,ORG,True,Q5186597,http://www.wikidata.org/entity/Q5186597,Critical Assembly,sculpture by Jim Sanborn,1.0,1.0,,True
+Hewlett & Duncan,ORG,False,,,,,0.0,,,False
+Anderson,PERSON,True,Q1848748,http://www.wikidata.org/entity/Q1848748,Anderson,family name,1.0,1.0,,True
+Lillian,GPE,True,Q16420442,http://www.wikidata.org/entity/Q16420442,Lillian,female given name,1.0,1.0,,True
+Mike,PERSON,True,Q361309,http://www.wikidata.org/entity/Q361309,Mike,male given name,1.0,1.0,,True
+Paul W.,PERSON,True,Q39026591,http://www.wikidata.org/entity/Q39026591,Paul W. Armstrong,researcher,0.6133,2.0,,False
+AAA,ORG,True,Q280732,http://www.wikidata.org/entity/Q280732,AAA,Japanese pop group,1.0,1.0,,True
+MeV,PERSON,True,Q121669336,http://www.wikidata.org/entity/Q121669336,Mev,given name,1.0,3.0,,True
+UK,GPE,True,Q212,http://www.wikidata.org/entity/Q212,Ukraine,country in Eastern Europe,0.4744,3.0,,False
+the Atomic Energy Commission,ORG,True,Q108653815,http://www.wikidata.org/entity/Q108653815,The Atomic Energy Commission / Leon Svirsky. - (07.1949),"Article from 'Scientific American', published in July 1949",0.6967,4.0,,False
+Harry S. Truman,PERSON,True,Q11613,http://www.wikidata.org/entity/Q11613,Harry S. Truman,president of the United States from 1945 to 1953; politician (1884–1972),1.0,1.0,,True
+Princeton University Press,ORG,True,Q1708210,http://www.wikidata.org/entity/Q1708210,Princeton University Press,independent publisher with close connections to Princeton University,1.0,1.0,,True
+National Park Service,ORG,True,Q308439,http://www.wikidata.org/entity/Q308439,National Park Service,United States federal agency,1.0,1.0,,True
+Project Alberta,ORG,True,Q7248998,http://www.wikidata.org/entity/Q7248998,Project Alberta,"section of the Manhattan Project, active 1945",1.0,1.0,,True
+Guardian,ORG,True,Q5614024,http://www.wikidata.org/entity/Q5614024,Guardian,1994 3D shoot 'em up video game,1.0,2.0,,True
+pp,PERSON,True,Q2112227,http://www.wikidata.org/entity/Q2112227,Progress Party,ruling party in Ghana (1969-1972),0.28,1.0,,False
+Leslie,PERSON,True,Q26736517,http://www.wikidata.org/entity/Q26736517,Leslie,unisex given name,1.0,1.0,,True
+United States Army Center of Military History,ORG,True,Q7889463,http://www.wikidata.org/entity/Q7889463,United States Army Center of Military History,directorate inside the United States Army,1.0,1.0,,True
+Somervell,PERSON,True,Q7559956,http://www.wikidata.org/entity/Q7559956,Somervell,family name,1.0,1.0,,True
+Catherine L.,PERSON,True,Q29570764,http://www.wikidata.org/entity/Q29570764,Catherine L. Mann,American economist,0.8576,4.0,,True
+Smyth,PERSON,True,Q27106112,http://www.wikidata.org/entity/Q27106112,Smyth,family name,1.0,1.0,,True
+New York City,GPE,True,Q60,http://www.wikidata.org/entity/Q60,New York City,most populous city in the United States,1.0,1.0,,True
+Michael,PERSON,True,Q4927524,http://www.wikidata.org/entity/Q4927524,Michael,male given name,1.0,1.0,,True
+Kennedy,PERSON,True,Q120401,http://www.wikidata.org/entity/Q120401,Kennedy,family name,1.0,1.0,,True
+Schuster,PERSON,True,Q1391305,http://www.wikidata.org/entity/Q1391305,Schuster,family name,1.0,1.0,,True
+Columbia University,ORG,True,Q49088,http://www.wikidata.org/entity/Q49088,Columbia University,"private university in New York City, New York, US",1.0,1.0,,True
+The United States,GPE,True,Q30,http://www.wikidata.org/entity/Q30,United States,country located primarily in North America,0.8967,1.0,,True
+J. Robert,PERSON,True,Q105424013,http://www.wikidata.org/entity/Q105424013,J. Robert Mahan,"politician in Massachusetts, US",0.78,2.0,,True
+Radiation Effects Research Foundation,ORG,True,Q7280334,http://www.wikidata.org/entity/Q7280334,Radiation Effects Research Foundation,US-Japan cooperative research institute,1.0,1.0,,True
+Robert Serber,PERSON,True,Q1385071,http://www.wikidata.org/entity/Q1385071,Robert Serber,American physicist (1909–1997),1.0,1.0,,True
+Connecticut,GPE,True,Q779,http://www.wikidata.org/entity/Q779,Connecticut,state of the United States of America,1.0,1.0,,True
+Henriksen,GPE,True,Q21492192,http://www.wikidata.org/entity/Q21492192,Henriksen,family name,1.0,1.0,,True
+Physical Review,ORG,True,Q869847,http://www.wikidata.org/entity/Q869847,Physical Review,scientific journal,1.0,2.0,,True
+Pentagon,ORG,True,Q18435290,http://www.wikidata.org/entity/Q18435290,Pentagon,"inner city of Brussels within the inner ring road, Belgium",1.0,1.0,,True
+"Sweeney, Antonucci & Antonucci 1997",ORG,False,,,,,0.0,,,False
+Charles,PERSON,True,Q2958359,http://www.wikidata.org/entity/Q2958359,Charles,male given name,1.0,1.0,,True
+Pennsylvania State University Press,ORG,True,Q7163300,http://www.wikidata.org/entity/Q7163300,Penn State University Press,American university press,0.901,1.0,,True
+William J.,PERSON,True,Q105319647,http://www.wikidata.org/entity/Q105319647,William J. Llope,physicist at Wayne State University,0.7992,1.0,,True
+J.R.,PERSON,True,Q716053,http://www.wikidata.org/entity/Q716053,J.R. Rotem,American record producer,0.6014,1.0,,False
+GAC,ORG,True,Q44606,http://www.wikidata.org/entity/Q44606,GACKT,Japanese musician and actor,0.78,4.0,,True
+Dolan,ORG,True,Q16869610,http://www.wikidata.org/entity/Q16869610,Dolan,family name,1.0,1.0,,True
+Navy,ORG,True,Q4508,http://www.wikidata.org/entity/Q4508,navy,military branch involved in naval warfare,1.0,1.0,,True
+Hoddeson,GPE,True,Q1825220,http://www.wikidata.org/entity/Q1825220,Lillian Hoddeson,American historian of science,0.6967,1.0,,False
+The Atomic Heritage Foundation,ORG,False,,,,,0.0,,,False
+FBI,ORG,True,Q42301907,http://www.wikidata.org/entity/Q42301907,FBI,2018 American crime drama television series,1.0,3.0,,True
+Bethe,ORG,True,Q37203820,http://www.wikidata.org/entity/Q37203820,Bethe,family name,1.0,1.0,,True
+Hans Bethe,PERSON,True,Q155794,http://www.wikidata.org/entity/Q155794,Hans Bethe,German-American nuclear physicist,1.0,1.0,,True
+Sublette,ORG,True,Q601626,http://www.wikidata.org/entity/Q601626,Sublette,"city in and the county seat of Haskell County, Kansas, United States",1.0,1.0,,True
+Leslie Groves,PERSON,True,Q314675,http://www.wikidata.org/entity/Q314675,Leslie Groves,United States Army Corps of Engineers officer (1896–1970),1.0,1.0,,True
+James,PERSON,True,Q677191,http://www.wikidata.org/entity/Q677191,James,male given name,1.0,1.0,,True
+Atomic Bomb,PERSON,True,Q16242753,http://www.wikidata.org/entity/Q16242753,Atomic Bomb,1997 studio album by Rivermaya,1.0,4.0,,True
+the Communist Party,ORG,True,Q5869265,http://www.wikidata.org/entity/Q5869265,history of the Communist Party of Vietnam,aspect of history,0.6633,2.0,,False
+University of California,ORG,True,Q184478,http://www.wikidata.org/entity/Q184478,University of California,"university system in California, United States",1.0,5.0,,True
+Luis Alvarez,PERSON,True,Q124908132,http://www.wikidata.org/entity/Q124908132,Luis Alvarez,1965-2019,1.0,4.0,,True
+Harvard,ORG,True,Q575682,http://www.wikidata.org/entity/Q575682,Harvard,"city in McHenry County, Illinois, United States",1.0,3.0,,True
+Peter,PERSON,True,Q2793400,http://www.wikidata.org/entity/Q2793400,Peter,male given name,1.0,1.0,,True
+Mark,PERSON,True,Q13610143,http://www.wikidata.org/entity/Q13610143,Mark,male given name,1.0,1.0,,True
+Harry S. Truman Presidential,PERSON,True,Q107494543,http://www.wikidata.org/entity/Q107494543,"Harry S. Truman presidential campaign, 1948",successful 1948 US presidential campaign,0.8187,2.0,,True
+the Interim Committee,ORG,False,,,,,0.0,,,False
+RERF,ORG,True,Q54949773,http://www.wikidata.org/entity/Q54949773,RERF-LC-MS,cell line,0.6014,1.0,,False
+Jumbo,PERSON,True,Q2262314,http://www.wikidata.org/entity/Q2262314,Jumbo,Dutch supermarket chain,1.0,1.0,,True
+Jumbo,GPE,True,Q2262314,http://www.wikidata.org/entity/Q2262314,Jumbo,Dutch supermarket chain,1.0,1.0,,True
+the Metallurgical Laboratory,ORG,False,,,,,0.0,,,False
+the Quebec Agreement,ORG,False,,,,,0.0,,,False
+Christy,PERSON,True,Q5113618,http://www.wikidata.org/entity/Q5113618,Christy,unisex given name,1.0,1.0,,True
+Serber,PERSON,True,Q37469453,http://www.wikidata.org/entity/Q37469453,Serber,family name,1.0,1.0,,True
+Truslow & Smith,ORG,False,,,,,0.0,,,False
+Samuel,PERSON,True,Q629347,http://www.wikidata.org/entity/Q629347,Samuel,male given name,1.0,1.0,,True
+MED,ORG,True,Q99413897,http://www.wikidata.org/entity/Q99413897,Medvik,"database of Czech scientific bibliography, mostly medicinal",0.6967,1.0,,False
+Enola Gay,ORG,True,Q204424,http://www.wikidata.org/entity/Q204424,Enola Gay,Boeing B-29 bomber which dropped the atomic bomb on Hiroshima,1.0,1.0,,True
+Carey,PERSON,True,Q5039154,http://www.wikidata.org/entity/Q5039154,Carey,family name,1.0,1.0,,True
+Thomas,PERSON,True,Q16428906,http://www.wikidata.org/entity/Q16428906,Thomas,male given name,1.0,1.0,,True

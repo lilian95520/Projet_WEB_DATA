@@ -1,0 +1,27 @@
+# ── Web crawling ────────────────────────────────────────────────────────────
+trafilatura==2.0.0
+
+# ── NLP / NER ───────────────────────────────────────────────────────────────
+spacy==3.8.13
+# After installing, download the English model:
+#   python -m spacy download en_core_web_sm
+
+# ── RDF / Knowledge Graph ───────────────────────────────────────────────────
+rdflib==7.6.0
+
+# ── Knowledge Graph Embeddings ──────────────────────────────────────────────
+pykeen==1.11.1
+torch>=2.0.0           # PyKEEN backend (install the CPU or CUDA build as needed)
+
+# ── RAG / LLM ───────────────────────────────────────────────────────────────
+requests==2.32.5
+# Ollama must be installed separately: https://ollama.com/download
+# Then run: ollama pull llama3.2:1b
+
+# ── Data handling & notebooks ───────────────────────────────────────────────
+pandas==2.3.3
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# ── Report generation ───────────────────────────────────────────────────────
+fpdf2==2.8.7

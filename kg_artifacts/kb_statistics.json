@@ -1,0 +1,17 @@
+{
+  "initial_kb": {
+    "triples": 21221,
+    "entities": 6100,
+    "relations": 269
+  },
+  "expanded_kb_only": {
+    "triples": 11877,
+    "entities": 4639,
+    "relations": 1335
+  },
+  "combined_kb": {
+    "triples": 33098,
+    "entities": 10739,
+    "relations": 1603
+  }
+}
